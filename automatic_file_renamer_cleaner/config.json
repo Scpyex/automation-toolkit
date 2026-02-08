@@ -1,0 +1,9 @@
+{
+  "folder": "files",
+  "lowercase": true,
+  "replace_spaces": true,
+  "remove_special_chars": true,
+  "add_numbering": true,
+  "number_format": "02",
+  "separator": "-"
+}
